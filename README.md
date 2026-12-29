@@ -10,7 +10,7 @@ true bounding box.
 
 ## Results
 
-Each network was trained for 4,000 steps of 32 pictures, which took 23 to 25 minutes on an Apple M3 Pro. All of them,
+Each network was trained for 4,000 steps of 32 pictures, which took 23 to 25 minutes on a laptop. All of them,
 and GrabCut, were then given up to 20 clicks on 300 pictures from each of three sets that training never touched.
 "Overlap" is intersection over union with the hand-drawn outline.
 
