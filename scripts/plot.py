@@ -41,7 +41,7 @@ def main():
     axes[-1].legend(frameon=False, loc="lower right")
     figure.tight_layout()
     arguments.out.parent.mkdir(exist_ok=True)
-    figure.savefig(arguments.out, dpi=130)
+    figure.savefig(arguments.out, dpi=130, metadata={"Software": None})
 
 
 if __name__ == "__main__":
